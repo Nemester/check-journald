@@ -238,3 +238,10 @@ command[check_journald]=/usr/lib/nagios/plugins/check_journald.sh $ARG1$
 ## License
 
 MIT
+
+---
+
+## ⭐ Support the Project
+
+If you find this project useful, please consider giving it a star on GitHub.
+It helps others discover the project and motivates me to keep improving it. Thank you for your support!
